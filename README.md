@@ -1,27 +1,52 @@
-<!-- Optional: upload a sky-themed banner to assets/sky-banner.png, then uncomment the line below.
-<p align="center"><img src="assets/sky-banner.png" alt="A serene sky transitioning from daylight to dusk" width="100%"></p>
---><div align="center">☁︎   ·   ✦   ·   ☾
-Hi, I'm Larasati Ayu Gantari.
-Software Engineering Technology Student · Frontend Developer
+<a href="https://larasatiayugantari.vercel.app">
+  <img src="./assets/hero.svg" width="100%" alt="Larasati Ayu Gantari — Design translated into working interfaces. Frontend engineering, Software Engineering Technology at UGM.">
+</a>
 
-Building thoughtful interfaces and reliable software.
+<p align="center">
+  <a href="https://larasatiayugantari.vercel.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gantarimentari?tab=repositories">Repositories</a>
+</p>
 
-Portfolio
-</div>About me
-I'm a Software Engineering Technology student at Universitas Gadjah Mada, with a focus on frontend development. I enjoy turning ideas into responsive, accessible, and thoughtfully designed web applications.
+I focus on frontend engineering: turning designs into reusable components, connecting interfaces to APIs, and building experiences that work beyond the happy path.
 
-Beyond the interface, I care about clean code, maintainability, and building software that solves real problems.
-- Currently deepening my skills in React, Next.js, and TypeScript.
-- Interested in design, software engineering, and computer vision.
-- 1st Place — GDGoC UGM Mini Hackathon 2026.
-Technologies
-Area	Tools
-Frontend	React, Next.js, Vue.js, TypeScript
-Backend & APIs	Laravel, REST APIs
-Development & Testing	Git, Docker, Selenium, CI/CD
-A little piece of my work
-Sky Portfolio — An interactive, sky-themed developer portfolio built with React.
+## What I work with
 
-Explore more of my work in the pinned repositories below.
-<div align="center">Always curious, always building. ✦
-</div>
+<img src="./assets/capabilities.svg" width="100%" alt="Interface engineering: design-to-code, responsive UI, reusable components, accessibility, React, Next.js, Vue.js, and TypeScript. API integration: REST APIs, Laravel, authentication, loading and error handling. Software quality: maintainable code, Java and Selenium testing, Git, Docker, and CI/CD.">
+
+## Selected work
+
+### [Sky Portfolio](https://github.com/gantarimentari/sky-portfolio)
+
+A React-based portfolio built around a continuous sky-inspired experience.
+
+- Developed the layout, responsive interface, and interactive transitions.
+- Organized project content and reusable components for maintainability.
+
+[Live website](https://larasatiayugantari.vercel.app) · React
+
+### APD Detection
+
+A team-built personal protective equipment detection application.
+
+- Implemented the frontend interface from design.
+- Integrated backend APIs into the application.
+
+Frontend development · API integration
+
+### [Favorite Places](https://github.com/gantarimentari/uts-pl-24-545756-SV-25752)
+
+A Laravel and Vue.js academic project with a containerized development environment.
+
+- Worked with Docker Compose, MySQL, and Nginx reverse proxy configuration.
+- Applied security headers and reviewed web application security through baseline scanning.
+
+Vue.js · Laravel · Docker · Nginx
+
+## Currently exploring
+
+Real-time computer vision for a planned mobile answer-sheet grading application, GradeLens.
+
+<p align="center">
+  <a href="https://larasatiayugantari.vercel.app">More about my work ↗</a>
+</p>
