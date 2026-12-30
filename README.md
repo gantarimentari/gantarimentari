@@ -1,9 +1,8 @@
 <a href="https://larasatiayugantari.vercel.app"><img src="./sky.svg" width="100%" alt="Larasati Ayu Gantari · Frontend Developer · Software Engineering Technology at UGM"></a>
 
 <p align="center">
-  <a href="https://larasatiayugantari.vercel.app"><b>Sky Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://larasatiayugantari.vercel.app"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/gantarimentari?tab=repositories">Repositories</a> &nbsp; · &nbsp;
-  <a href="https://github.com/gantarimentari/sky-portfolio">Behind the sky</a>
 </p>
 
 Hi, I’m **Larasati**. I study Software Engineering Technology at Universitas Gadjah Mada. I like figuring out what people need to see next, whether they’re checking a safety alert on a dashboard or saving a favorite place on a map.
@@ -47,7 +46,7 @@ Hi, I’m **Larasati**. I study Software Engineering Technology at Universitas G
       <sub>React · Java · Selenium</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kentarotaro/DontForgetSleep"><img width="100%" src="./assets/dont-forget-sleep.webp" alt="Don’t Forget Sleep interface preview"></a>
+      <a href="https://github.com/kentarotaro/DontForgetSleep"><img width="100%" src="./dont-forget-sleep.webp" alt="Don’t Forget Sleep interface preview"></a>
       <h3><a href="https://github.com/kentarotaro/DontForgetSleep">Don’t Forget Sleep ↗</a></h3>
       <p>I helped build an Android app that lets people log their sleep and look back at their routines.</p>
       <sub>Flutter · Dart</sub>
