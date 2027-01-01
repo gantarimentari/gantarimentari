@@ -59,4 +59,4 @@ Hi, I’m **Larasati**. I study Software Engineering Technology at Universitas G
 - **KOMATIK UGM** · I taught an introductory Next.js session on building web interfaces with React.
 
 
-<p align="center">☁️ &nbsp; <a href="https://larasatiayugantari.vercel.app">Explore my portfolio </a> &nbsp; ☁️</p>
+<p align="center"> <a href="https://larasatiayugantari.vercel.app">Explore my portfolio </a> &nbsp; ☁️</p>
